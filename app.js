@@ -29,6 +29,7 @@ function render()
     rowStyle.marginBottom = '10px';
     rowStyle.border = '2px solid #040112';
     rowStyle.color = '#040112';
+    rowStyle.width = '300px';
     const button=document.createElement('button');
     button.textContent='Delete';button.onclick=()=>{
         tasks.splice(index, 1);
